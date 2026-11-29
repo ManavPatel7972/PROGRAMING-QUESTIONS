@@ -36,4 +36,27 @@ public class NthDigit {
 
     // }
 
+    long digits = 1;
+    long count = 9;
+    long start = 1;
+
+    // Find the digit-length group
+    while (n > digits * count) {
+        n -= digits * count;
+
+        digits++;
+        count *= 10;
+        start *= 10;
+    }
+
+    // Find the actual number
+    long number = start + (n - 1) / digits;
+
+    // Find the digit position
+    int position = (int) ((n - 1) % digits);
+
+    String s = String.valueOf(number);
+
+    return s.charAt(position) - '0';
+
 }
