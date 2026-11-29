@@ -26,13 +26,13 @@ public class NthDigit {
     }
 
     // public int nthDigitMethod2(int n) {
-    //     String seq = "";
+    // String seq = "";
 
-    //     for (int i = 1; seq.length() < n; i++) {
-    //         seq = seq + i;
-    //     }
+    // for (int i = 1; seq.length() < n; i++) {
+    // seq = seq + i;
+    // }
 
-    //     return seq.charAt(n - 1) - '0';
+    // return seq.charAt(n - 1) - '0';
 
     // }
 
@@ -41,7 +41,8 @@ public class NthDigit {
     long start = 1;
 
     // Find the digit-length group
-    while (n > digits * count) {
+    while(n>digits*count)
+    {
         n -= digits * count;
 
         digits++;
@@ -57,6 +58,6 @@ public class NthDigit {
 
     String s = String.valueOf(number);
 
-    return s.charAt(position) - '0';
+    return s.charAt(position)-'0';
 
 }
