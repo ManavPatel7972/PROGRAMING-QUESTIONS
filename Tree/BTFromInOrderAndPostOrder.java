@@ -17,7 +17,7 @@ public class BTFromInOrderAndPostOrder {
     }
 
     public static TreeNode buildTree(int[] postOrder, int[] inOrder) {
-        
+
         if (postOrder.length != inOrder.length)
             return null;
 
@@ -41,9 +41,9 @@ public class BTFromInOrderAndPostOrder {
         int indexRoot = inMap.get(root.val);
         int numLeft = indexRoot - inStart;
 
-        root.left = helper(postOrder, postStart, postStart + numLeft -1, inOrder, inStart, indexRoot - 1, inMap);
+        root.left = helper(postOrder, postStart, postStart + numLeft - 1, inOrder, inStart, indexRoot - 1, inMap);
 
-        root.right = helper(postOrder, postStart + numLeft,  postEnd , inOrder, indexRoot + 1, inEnd, inMap);
+        root.right = helper(postOrder, postStart + numLeft, postEnd, inOrder, indexRoot + 1, inEnd, inMap);
 
         return root;
 
