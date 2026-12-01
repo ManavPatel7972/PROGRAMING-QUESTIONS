@@ -20,7 +20,7 @@ public class PrimsAlgorithm {
         adj.get(2).add(new int[] { 0, 1 });
 
         System.out.println(spanningTree(V, adj));
-    }   
+    }
 
     public static int spanningTree(int V, ArrayList<ArrayList<int[]>> adj) {
 
@@ -63,7 +63,6 @@ public class PrimsAlgorithm {
             }
 
         }
-
 
         System.out.println("Edges in the Minimum Spanning Tree:");
         for (int[] edge : mst) {
