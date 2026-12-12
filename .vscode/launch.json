@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "LongestSubstringWithoutRepeatingCharacters",
+      "request": "launch",
+      "mainClass": "String.LongestSubstringWithoutRepeatingCharacters",
+      "projectName": "DSA_21c894e6"
+    },
+    {
+      "type": "java",
       "name": "RelativeRanks",
       "request": "launch",
       "mainClass": "RelativeRanks",
