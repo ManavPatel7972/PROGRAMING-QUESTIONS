@@ -3,6 +3,62 @@
   "configurations": [
     {
       "type": "java",
+      "name": "SumOfSubarrayRanges",
+      "request": "launch",
+      "mainClass": "SumOfSubarrayRanges",
+      "projectName": "DSA_21c894e6"
+    },
+    {
+      "type": "java",
+      "name": "P_09",
+      "request": "launch",
+      "mainClass": "P_09",
+      "projectName": "DSA_21c894e6"
+    },
+    {
+      "type": "java",
+      "name": "P_03",
+      "request": "launch",
+      "mainClass": "P_03",
+      "projectName": "DSA_21c894e6"
+    },
+    {
+      "type": "java",
+      "name": "CombinationSum",
+      "request": "launch",
+      "mainClass": "CombinationSum",
+      "projectName": "DSA_21c894e6"
+    },
+    {
+      "type": "java",
+      "name": "StartPattern",
+      "request": "launch",
+      "mainClass": "StartPattern",
+      "projectName": "DSA_21c894e6"
+    },
+    {
+      "type": "java",
+      "name": "P_01",
+      "request": "launch",
+      "mainClass": "P_01",
+      "projectName": "DSA_21c894e6"
+    },
+    {
+      "type": "java",
+      "name": "Program_01",
+      "request": "launch",
+      "mainClass": "Program_01",
+      "projectName": "DSA_21c894e6"
+    },
+    {
+      "type": "java",
+      "name": "P_02",
+      "request": "launch",
+      "mainClass": "P_02",
+      "projectName": "DSA_21c894e6"
+    },
+    {
+      "type": "java",
       "name": "LongestSubstringWithoutRepeatingCharacters",
       "request": "launch",
       "mainClass": "String.LongestSubstringWithoutRepeatingCharacters",
