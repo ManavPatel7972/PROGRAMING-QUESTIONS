@@ -26,6 +26,10 @@ public class LongestPalindrome {
             }
         }
 
+        if (oddFound) {
+            cnt++;
+        }
+
         return cnt;
     }
 }
