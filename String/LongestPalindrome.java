@@ -32,4 +32,38 @@ public class LongestPalindrome {
 
         return cnt;
     }
+
+    public static int longestPalindromeArray(String s) {
+
+        int[] arr = new int[52];
+        int n = s.length();
+
+        for (int i = 0; i < n; i++) {
+
+            char ch = s.charAt(i);
+
+            if (ch >= 'a' && ch <= 'z') {
+                arr[ch - 'a']++;
+            } else if (ch >= 'A' && ch <= 'Z') {
+                arr[ch - 'A' + 26]++;
+            }
+        }
+
+        int cnt = 0;
+        boolean oddFound = false;
+        for (int i : arr) {
+            if (i % 2 == 0) {
+                cnt += i;
+            } else {
+                cnt += i - 1;
+                oddFound = true;
+            }
+        }
+
+        if (oddFound) {
+            cnt++;
+        }
+
+        return cnt;
+    }
 }
