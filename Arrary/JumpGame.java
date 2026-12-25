@@ -20,4 +20,29 @@ public class JumpGame {
 
         return true;
     }
+
+    // ! using dp
+
+    public static boolean canReachDP(int[] arr) {
+
+        int n = arr.length;
+
+        boolean[] dp = new boolean[n];
+
+        dp[0] = true;
+
+        for (int i = 0; i < n; i++) {
+
+            if (dp[i]) {
+
+                for (int j = 1; j <= arr[i]; j++) {
+                    if (i + j < n) {
+                        dp[i + j] = true;
+                    }
+                }
+            }
+        }
+
+        return dp[n - 1];
+    }
 }
