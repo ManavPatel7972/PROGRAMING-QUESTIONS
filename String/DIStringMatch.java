@@ -31,4 +31,25 @@ public class DIStringMatch {
         return arr;
 
     }
+
+    public int[] diStringMatchOptimal(String s) {
+
+        int iCount = 0;
+        int dCount = s.length();
+
+        int[] arr = new int[s.length() + 1];
+
+        for (int i = 0; i < s.length(); i++) {
+
+            if (s.charAt(i) == 'I') {
+                arr[i] = iCount++;
+            } else {
+                arr[i] = dCount--;
+            }
+        }
+
+        arr[s.length()] = iCount;
+        return arr;
+
+    }
 }
